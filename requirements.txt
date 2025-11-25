@@ -1,0 +1,15 @@
+# Core ML libraries
+torch>=2.0.0
+scikit-learn>=1.4.0
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Serialization / utilities
+joblib>=1.3.2
+
+# Optional (for metrics & date handling)
+python-dateutil>=2.9.0
+requests
+
+# Train the model
+python3 train_fraud_model.py --csv hackathon_train.csv --artifacts_dir artifacts 
